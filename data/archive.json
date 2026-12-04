@@ -20408,5 +20408,135 @@
         "org": "Anthropic"
       }
     ]
+  },
+  {
+    "date": "2026-08-25",
+    "models": [
+      {
+        "name": "claude-opus-5-max",
+        "score": 1690.6,
+        "org": "Anthropic"
+      },
+      {
+        "name": "kimi-k3-max",
+        "score": 1673.7,
+        "org": "Moonshot"
+      },
+      {
+        "name": "qwen3.8-max",
+        "score": 1668.9,
+        "org": "Alibaba"
+      },
+      {
+        "name": "claude-opus-5-high",
+        "score": 1662.6,
+        "org": "Anthropic"
+      },
+      {
+        "name": "grok-4.6-high",
+        "score": 1628.8,
+        "org": "SpaceXAI"
+      },
+      {
+        "name": "claude-fable-5",
+        "score": 1626.3,
+        "org": "Anthropic"
+      },
+      {
+        "name": "gpt-5.6-sol-xhigh-codex-harness",
+        "score": 1618.7,
+        "org": "OpenAI"
+      },
+      {
+        "name": "glm-5.3-max",
+        "score": 1598.6,
+        "org": "Z.ai"
+      },
+      {
+        "name": "qwen3.8-27b",
+        "score": 1594.8,
+        "org": "Alibaba"
+      },
+      {
+        "name": "gemini-3.7-flash-high",
+        "score": 1587.0,
+        "org": "Google"
+      },
+      {
+        "name": "glm-5.2-max",
+        "score": 1582.1,
+        "org": "Z.ai"
+      },
+      {
+        "name": "deepseek-v4-pro-high-20260813",
+        "score": 1581.6,
+        "org": "DeepSeek"
+      },
+      {
+        "name": "deepseek-v4-flash-high",
+        "score": 1579.1,
+        "org": "DeepSeek"
+      },
+      {
+        "name": "claude-opus-4-8-high",
+        "score": 1563.5,
+        "org": "Anthropic"
+      },
+      {
+        "name": "claude-opus-4-7",
+        "score": 1557.5,
+        "org": "Anthropic"
+      },
+      {
+        "name": "claude-opus-4-7-high",
+        "score": 1556.7,
+        "org": "Anthropic"
+      },
+      {
+        "name": "grok-4.5",
+        "score": 1556.4,
+        "org": "SpaceXAI"
+      },
+      {
+        "name": "claude-opus-4-6-high",
+        "score": 1545.7,
+        "org": "Anthropic"
+      },
+      {
+        "name": "claude-opus-4-8",
+        "score": 1539.1,
+        "org": "Anthropic"
+      },
+      {
+        "name": "muse-spark-1.1",
+        "score": 1539.0,
+        "org": "Meta"
+      },
+      {
+        "name": "gemini-3.6-flash-high",
+        "score": 1538.9,
+        "org": "Google"
+      },
+      {
+        "name": "claude-sonnet-5-high",
+        "score": 1538.6,
+        "org": "Anthropic"
+      },
+      {
+        "name": "claude-opus-4-6",
+        "score": 1536.3,
+        "org": "Anthropic"
+      },
+      {
+        "name": "muse-spark-1.2-xhigh",
+        "score": 1533.7,
+        "org": "Meta"
+      },
+      {
+        "name": "claude-sonnet-4-6",
+        "score": 1522.5,
+        "org": "Anthropic"
+      }
+    ]
   }
 ]
