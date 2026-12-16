@@ -1,135 +1,5 @@
 [
   {
-    "date": "2026-09-06",
-    "models": [
-      {
-        "name": "gpt-6-astra-max",
-        "score": 1797.0,
-        "org": "OpenAI"
-      },
-      {
-        "name": "claude-fable-5.1-max",
-        "score": 1762.2,
-        "org": "Anthropic"
-      },
-      {
-        "name": "claude-opus-5-max",
-        "score": 1687.6,
-        "org": "Anthropic"
-      },
-      {
-        "name": "qwen3.8-max-0902",
-        "score": 1686.1,
-        "org": "Alibaba"
-      },
-      {
-        "name": "kimi-k3-max",
-        "score": 1674.3,
-        "org": "Moonshot"
-      },
-      {
-        "name": "qwen3.8-max",
-        "score": 1670.1,
-        "org": "Alibaba"
-      },
-      {
-        "name": "claude-opus-5-high",
-        "score": 1661.5,
-        "org": "Anthropic"
-      },
-      {
-        "name": "claude-fable-5",
-        "score": 1629.0,
-        "org": "Anthropic"
-      },
-      {
-        "name": "qwen3.8-flash-next",
-        "score": 1626.5,
-        "org": "Alibaba"
-      },
-      {
-        "name": "grok-4.6-high",
-        "score": 1624.9,
-        "org": "SpaceXAI"
-      },
-      {
-        "name": "muse-spark-1.3-xhigh",
-        "score": 1622.5,
-        "org": "Meta"
-      },
-      {
-        "name": "hy4-preview",
-        "score": 1621.3,
-        "org": "Tencent"
-      },
-      {
-        "name": "gpt-5.6-sol-xhigh-codex-harness",
-        "score": 1617.4,
-        "org": "OpenAI"
-      },
-      {
-        "name": "glm-5.3-max",
-        "score": 1609.0,
-        "org": "Z.ai"
-      },
-      {
-        "name": "glm-5.3-flash",
-        "score": 1605.0,
-        "org": "Z.ai"
-      },
-      {
-        "name": "qwen3.8-27b",
-        "score": 1593.7,
-        "org": "Alibaba"
-      },
-      {
-        "name": "gemini-3.7-flash-high",
-        "score": 1586.9,
-        "org": "Google"
-      },
-      {
-        "name": "glm-5.2-max",
-        "score": 1586.6,
-        "org": "Z.ai"
-      },
-      {
-        "name": "deepseek-v4-pro-high-20260813",
-        "score": 1581.7,
-        "org": "DeepSeek"
-      },
-      {
-        "name": "deepseek-v4-flash-high",
-        "score": 1579.6,
-        "org": "DeepSeek"
-      },
-      {
-        "name": "gemini-3.8-flash-high",
-        "score": 1567.2,
-        "org": "Google"
-      },
-      {
-        "name": "claude-opus-4-8-high",
-        "score": 1562.7,
-        "org": "Anthropic"
-      },
-      {
-        "name": "claude-opus-4-7",
-        "score": 1557.3,
-        "org": "Anthropic"
-      },
-      {
-        "name": "grok-4.5",
-        "score": 1555.9,
-        "org": "SpaceXAI"
-      },
-      {
-        "name": "claude-opus-4-7-high",
-        "score": 1555.6,
-        "org": "Anthropic"
-      }
-    ]
-  },
-  {
     "date": "2026-09-07",
     "models": [
       {
@@ -12995,6 +12865,136 @@
       {
         "name": "qwen3.8-max-0902",
         "score": 1668.3,
+        "org": "Alibaba"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-16",
+    "models": [
+      {
+        "name": "gpt-6.3-astra-max",
+        "score": 1949.0,
+        "org": "OpenAI"
+      },
+      {
+        "name": "claude-opus-5.5-max",
+        "score": 1817.6,
+        "org": "Anthropic"
+      },
+      {
+        "name": "claude-fable-5.2-xhigh",
+        "score": 1816.7,
+        "org": "Anthropic"
+      },
+      {
+        "name": "gpt-6.2-astra-max",
+        "score": 1776.3,
+        "org": "OpenAI"
+      },
+      {
+        "name": "claude-sonnet-5.5-xhigh",
+        "score": 1770.9,
+        "org": "Anthropic"
+      },
+      {
+        "name": "gpt-6-astra-max",
+        "score": 1765.7,
+        "org": "OpenAI"
+      },
+      {
+        "name": "gemini-4-carbon-high",
+        "score": 1758.4,
+        "org": "Google"
+      },
+      {
+        "name": "gemini-4-neon-xhigh",
+        "score": 1758.4,
+        "org": "Google"
+      },
+      {
+        "name": "gpt-6.2-sol-max",
+        "score": 1755.1,
+        "org": "OpenAI"
+      },
+      {
+        "name": "gpt-6.1-sol-max",
+        "score": 1749.9,
+        "org": "OpenAI"
+      },
+      {
+        "name": "claude-fable-5.1-max",
+        "score": 1743.0,
+        "org": "Anthropic"
+      },
+      {
+        "name": "qwen4-max-xhigh",
+        "score": 1739.2,
+        "org": "Alibaba"
+      },
+      {
+        "name": "mai-code-2.1",
+        "score": 1737.4,
+        "org": "Microsoft-Ai"
+      },
+      {
+        "name": "minimax-m4",
+        "score": 1731.6,
+        "org": "MiniMax"
+      },
+      {
+        "name": "muse-wonder-full-max",
+        "score": 1721.7,
+        "org": "Meta"
+      },
+      {
+        "name": "claude-sonnet-5.5-high",
+        "score": 1710.9,
+        "org": "Anthropic"
+      },
+      {
+        "name": "deepseek-v4.1-flash-20261214-max",
+        "score": 1709.6,
+        "org": "DeepSeek"
+      },
+      {
+        "name": "gemini-4-hydrogen-xhigh",
+        "score": 1700.5,
+        "org": "Google"
+      },
+      {
+        "name": "gpt-6.1-terra-max",
+        "score": 1692.4,
+        "org": "OpenAI"
+      },
+      {
+        "name": "claude-opus-5-max",
+        "score": 1692.0,
+        "org": "Anthropic"
+      },
+      {
+        "name": "glm-5.4-max",
+        "score": 1690.7,
+        "org": "Z.ai"
+      },
+      {
+        "name": "gemini-4-argon-high",
+        "score": 1683.6,
+        "org": "Google"
+      },
+      {
+        "name": "kimi-k3.1-pro-max",
+        "score": 1683.3,
+        "org": "Moonshot"
+      },
+      {
+        "name": "gpt-6-sol-max",
+        "score": 1673.3,
+        "org": "OpenAI"
+      },
+      {
+        "name": "qwen3.8-max",
+        "score": 1670.9,
         "org": "Alibaba"
       }
     ]
